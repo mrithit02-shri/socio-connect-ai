@@ -1,0 +1,14 @@
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+dist/
+
+# Local database files
+backend/*.db
+*.sqlite
+*.sqlite3
