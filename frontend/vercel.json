@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://enchanting-nourishment-production-7b644a6d.up.railway.app/api/:path*"
+    },
+    {
+      "source": "/uploads/:path*",
+      "destination": "https://enchanting-nourishment-production-7b644a6d.up.railway.app/uploads/:path*"
+    }
+  ]
+}
