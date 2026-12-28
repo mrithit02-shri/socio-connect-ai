@@ -31,6 +31,8 @@ export default defineConfig({
     },
   },
   preview: {
+    allowedHosts: ['grateful-encouragement-production-c8fa42bd.up.railway.app'],
     proxy: apiProxy,
   },
 })
+
